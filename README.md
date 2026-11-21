@@ -52,3 +52,8 @@ Standard library only; `mcp_server.py` declares its one dependency (the MCP SDK)
 Python 3.11 from uv is deliberate: arXiv answered HTTP 406 to Python 3.12.6 with OpenSSL 3.0.15 on 2026-09-21.
 
 Maintained as my own weekly paper radar (GitHub Actions); the MCP server reads the demo workspace.
+
+The demo ledger is frozen on purpose. Its three rows were last verified on 2026-10-01, so from 2026-10-15 the 14-day
+staleness rule (`STALE_DAYS` in `ledger.py`) skips all of them, and every weekly run since 2026-10-19 lists nothing
+(`demo/runs.txt`, `ledger rows active 0 of 3` in `demo/candidates/2026-W47.md`). That is the rule doing its job: a
+problem nobody re-checks stops pulling papers. The weeks with matches are 2026-W40 to 2026-W42.
